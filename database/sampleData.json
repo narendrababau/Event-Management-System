@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Tech Innovations Conference 2025",
+    "description": "A full-day conference on the latest trends in AI, cloud, and web technologies.",
+    "category": "Conference",
+    "location": "Bangalore",
+    "venue": "Convention Center Hall A",
+    "eventDate": "2025-12-15",
+    "startTime": "09:30",
+    "endTime": "17:00",
+    "capacity": 300,
+    "registeredCount": 120,
+    "organizer": "TechWorld Events",
+    "status": "Upcoming",
+    "imageUrl": ""
+  },
+  {
+    "title": "Frontend React Workshop",
+    "description": "Hands-on workshop focusing on building production-ready React applications.",
+    "category": "Workshop",
+    "location": "Chennai",
+    "venue": "SkillHub Lab 2",
+    "eventDate": "2025-12-10",
+    "startTime": "10:00",
+    "endTime": "16:00",
+    "capacity": 50,
+    "registeredCount": 45,
+    "organizer": "CodeCraft Academy",
+    "status": "Upcoming",
+    "imageUrl": ""
+  },
+  {
+    "title": "AI in Healthcare Seminar",
+    "description": "Expert talks and panel discussions on using AI safely in healthcare.",
+    "category": "Seminar",
+    "location": "Hyderabad",
+    "venue": "MedTech Hall 3",
+    "eventDate": "2025-11-20",
+    "startTime": "14:00",
+    "endTime": "18:00",
+    "capacity": 150,
+    "registeredCount": 140,
+    "organizer": "HealthAI Forum",
+    "status": "Completed",
+    "imageUrl": ""
+  },
+  {
+    "title": "Developers Meetup - JavaScript Edition",
+    "description": "Monthly meetup for JavaScript enthusiasts to network and share knowledge.",
+    "category": "Meetup",
+    "location": "Bangalore",
+    "venue": "Community Space, 5th Floor",
+    "eventDate": "2025-12-05",
+    "startTime": "18:30",
+    "endTime": "20:30",
+    "capacity": 80,
+    "registeredCount": 60,
+    "organizer": "JS Bangalore",
+    "status": "Ongoing",
+    "imageUrl": ""
+  }
+]
